@@ -1379,6 +1379,10 @@ MOBILE RESPONSIVENESS ↓
         align-items: center;
     }
 
+    .plan {
+        margin-right: 0;
+    }
+
     .nav__links {
         display: none;
     }
